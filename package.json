@@ -1,0 +1,27 @@
+{
+  "name": "prompt-engineering-knowledge-base",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js scraper and structured Markdown + JSONL knowledge base of the DAIR.AI Prompt Engineering Guide (134 pages, RAG-ready).",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.mjs",
+    "build": "node scripts/scrape.mjs --build-only",
+    "audit": "node scripts/audit.mjs"
+  },
+  "keywords": [
+    "prompt-engineering",
+    "context-engineering",
+    "rag",
+    "knowledge-base",
+    "llm",
+    "ai-agents",
+    "scraper",
+    "jsonl",
+    "markdown"
+  ],
+  "author": "Matheus Mendez",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

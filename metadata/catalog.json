@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "index",
+    "title": "Prompt Engineering Guide",
+    "url": "https://www.promptingguide.ai/",
+    "route": "/",
+    "section": "root",
+    "breadcrumbs": [
+      "Prompt Engineering"
+    ],
+    "file_path": "knowledge_base/index.md",
+    "word_count": 249,
+    "char_count": 1867
+  },
+  {
+    "id": "about",
+    "title": "About",
+    "url": "https://www.promptingguide.ai/about",
+    "route": "/about",
+    "section": "about",
+    "breadcrumbs": [],
+    "file_path": "knowledge_base/about.md",
+    "word_count": 113,
+    "char_count": 1007
+  },
+  {
+    "id": "agents",
+    "title": "Agents",
+    "url": "https://www.promptingguide.ai/agents",
+    "route": "/agents",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents"
+    ],
+    "file_path": "knowledge_base/agents/index.md",
+    "word_count": 56,
+    "char_count": 446
+  },
+  {
+    "id": "agents/ai-workflows-vs-ai-agents",
+    "title": "AI Workflows vs. AI Agents",
+    "url": "https://www.promptingguide.ai/agents/ai-workflows-vs-ai-agents",
+    "route": "/agents/ai-workflows-vs-ai-agents",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "AI Workflows vs AI Agents"
+    ],
+    "file_path": "knowledge_base/agents/ai-workflows-vs-ai-agents.md",
+    "word_count": 1401,
+    "char_count": 10713
+  },
+  {
+    "id": "agents/components",
+    "title": "Agent Components",
+    "url": "https://www.promptingguide.ai/agents/components",
+    "route": "/agents/components",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Agent Components"
+    ],
+    "file_path": "knowledge_base/agents/components.md",
+    "word_count": 381,
+    "char_count": 2834
+  },
+  {
+    "id": "agents/context-engineering",
+    "title": "Why Context Engineering?",
+    "url": "https://www.promptingguide.ai/agents/context-engineering",
+    "route": "/agents/context-engineering",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Context Engineering for AI Agents"
+    ],
+    "file_path": "knowledge_base/agents/context-engineering.md",
+    "word_count": 1323,
+    "char_count": 9408
+  },
+  {
+    "id": "agents/context-engineering-deep-dive",
+    "title": "Context Engineering Deep Dive: Building a Deep Research Agent",
+    "url": "https://www.promptingguide.ai/agents/context-engineering-deep-dive",
+    "route": "/agents/context-engineering-deep-dive",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Context Engineering Deep Dive"
+    ],
+    "file_path": "knowledge_base/agents/context-engineering-deep-dive.md",
+    "word_count": 1759,
+    "char_count": 12001
+  },
+  {
+    "id": "agents/deep-agents",
+    "title": "Deep Agents",
+    "url": "https://www.promptingguide.ai/agents/deep-agents",
+    "route": "/agents/deep-agents",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Deep Agents"
+    ],
+    "file_path": "knowledge_base/agents/deep-agents.md",
+    "word_count": 884,
+    "char_count": 7336
+  },
+  {
+    "id": "agents/function-calling",
+    "title": "Function Calling in AI Agents",
+    "url": "https://www.promptingguide.ai/agents/function-calling",
+    "route": "/agents/function-calling",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Function Calling"
+    ],
+    "file_path": "knowledge_base/agents/function-calling.md",
+    "word_count": 1499,
+    "char_count": 10967
+  },
+  {
+    "id": "agents/introduction",
+    "title": "Introduction to AI Agents",
+    "url": "https://www.promptingguide.ai/agents/introduction",
+    "route": "/agents/introduction",
+    "section": "agents",
+    "breadcrumbs": [
+      "AI Agents",
+      "Introduction to Agents"
+    ],
+    "file_path": "knowledge_base/agents/introduction.md",
+    "word_count": 424,
+    "char_count": 3119
+  },
+  {
+    "id": "applications",
+    "title": "LLM Applications & Guides",
+    "url": "https://www.promptingguide.ai/applications",
+    "route": "/applications",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications"
+    ],
+    "file_path": "knowledge_base/applications/index.md",
+    "word_count": 32,
+    "char_count": 196
+  },
+  {
+    "id": "applications/coding",
+    "title": "Generating Code",
+    "url": "https://www.promptingguide.ai/applications/coding",
+    "route": "/applications/coding",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Generating Code"
+    ],
+    "file_path": "knowledge_base/applications/coding.md",
+    "word_count": 1088,
+    "char_count": 7212
+  },
+  {
+    "id": "applications/context-caching",
+    "title": "Context Caching with Gemini 1.5 Flash",
+    "url": "https://www.promptingguide.ai/applications/context-caching",
+    "route": "/applications/context-caching",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Context Caching with LLMs"
+    ],
+    "file_path": "knowledge_base/applications/context-caching.md",
+    "word_count": 381,
+    "char_count": 2787
+  },
+  {
+    "id": "applications/finetuning-gpt4o",
+    "title": "Fine-Tuning with GPT-4o Models",
+    "url": "https://www.promptingguide.ai/applications/finetuning-gpt4o",
+    "route": "/applications/finetuning-gpt4o",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Fine-tuning GPT-4o"
+    ],
+    "file_path": "knowledge_base/applications/finetuning-gpt4o.md",
+    "word_count": 325,
+    "char_count": 2535
+  },
+  {
+    "id": "applications/function_calling",
+    "title": "Function Calling with LLMs",
+    "url": "https://www.promptingguide.ai/applications/function_calling",
+    "route": "/applications/function_calling",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Function Calling"
+    ],
+    "file_path": "knowledge_base/applications/function_calling.md",
+    "word_count": 936,
+    "char_count": 7391
+  },
+  {
+    "id": "applications/generating",
+    "title": "Generating Data",
+    "url": "https://www.promptingguide.ai/applications/generating",
+    "route": "/applications/generating",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Generating Data"
+    ],
+    "file_path": "knowledge_base/applications/generating.md",
+    "word_count": 219,
+    "char_count": 1273
+  },
+  {
+    "id": "applications/generating_textbooks",
+    "title": "Tackling Generated Datasets Diversity",
+    "url": "https://www.promptingguide.ai/applications/generating_textbooks",
+    "route": "/applications/generating_textbooks",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Tackling Generated Datasets Diversity"
+    ],
+    "file_path": "knowledge_base/applications/generating_textbooks.md",
+    "word_count": 1973,
+    "char_count": 13133
+  },
+  {
+    "id": "applications/pf",
+    "title": "Prompt Function",
+    "url": "https://www.promptingguide.ai/applications/pf",
+    "route": "/applications/pf",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Prompt Function"
+    ],
+    "file_path": "knowledge_base/applications/pf.md",
+    "word_count": 1023,
+    "char_count": 6822
+  },
+  {
+    "id": "applications/synthetic_rag",
+    "title": "Generating Synthetic Dataset for RAG",
+    "url": "https://www.promptingguide.ai/applications/synthetic_rag",
+    "route": "/applications/synthetic_rag",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Generating Synthetic Dataset for RAG"
+    ],
+    "file_path": "knowledge_base/applications/synthetic_rag.md",
+    "word_count": 1235,
+    "char_count": 8762
+  },
+  {
+    "id": "applications/workplace_casestudy",
+    "title": "Graduate Job Classification Case Study",
+    "url": "https://www.promptingguide.ai/applications/workplace_casestudy",
+    "route": "/applications/workplace_casestudy",
+    "section": "applications",
+    "breadcrumbs": [
+      "Applications",
+      "Graduate Job Classification Case Study"
+    ],
+    "file_path": "knowledge_base/applications/workplace_casestudy.md",
+    "word_count": 692,
+    "char_count": 3919
+  },
+  {
+    "id": "courses",
+    "title": "Prompt Engineering Courses",
+    "url": "https://www.promptingguide.ai/courses",
+    "route": "/courses",
+    "section": "courses",
+    "breadcrumbs": [
+      "🎓 Courses"
+    ],
+    "file_path": "knowledge_base/courses.md",
+    "word_count": 136,
+    "char_count": 964
+  },
+  {
+    "id": "datasets",
+    "title": "Datasets",
+    "url": "https://www.promptingguide.ai/datasets",
+    "route": "/datasets",
+    "section": "datasets",
+    "breadcrumbs": [
+      "Datasets"
+    ],
+    "file_path": "knowledge_base/datasets.md",
+    "word_count": 40,
+    "char_count": 772
+  },
+  {
+    "id": "guides/4o-image-generation",
+    "title": "4o Image Generation",
+    "url": "https://www.promptingguide.ai/guides/4o-image-generation",
+    "route": "/guides/4o-image-generation",
+    "section": "guides",
+    "breadcrumbs": [
+      "Guides",
+      "4o Image Generation"
+    ],
+    "file_path": "knowledge_base/guides/4o-image-generation.md",
+    "word_count": 1858,
+    "char_count": 14657
+  },
+  {
+    "id": "guides/context-engineering-guide",
+    "title": "Context Engineering Guide",
+    "url": "https://www.promptingguide.ai/guides/context-engineering-guide",
+    "route": "/guides/context-engineering-guide",
+    "section": "guides",
+    "breadcrumbs": [
+      "Guides",
+      "Context Engineering Guide"
+    ],
+    "file_path": "knowledge_base/guides/context-engineering-guide.md",
+    "word_count": 2796,
+    "char_count": 20325
+  },
+  {
+    "id": "guides/deep-research",
+    "title": "Deep Research",
+    "url": "https://www.promptingguide.ai/guides/deep-research",
+    "route": "/guides/deep-research",
+    "section": "guides",
+    "breadcrumbs": [
+      "Guides",
+      "OpenAI Deep Research"
+    ],
+    "file_path": "knowledge_base/guides/deep-research.md",
+    "word_count": 1967,
+    "char_count": 15270
+  },
+  {
+    "id": "guides/optimizing-prompts",
+    "title": "Optimizing Prompts",
+    "url": "https://www.promptingguide.ai/guides/optimizing-prompts",
+    "route": "/guides/optimizing-prompts",
+    "section": "guides",
+    "breadcrumbs": [
+      "Guides",
+      "Optimizing Prompts"
+    ],
+    "file_path": "knowledge_base/guides/optimizing-prompts.md",
+    "word_count": 351,
+    "char_count": 2837
+  },
+  {
+    "id": "guides/reasoning-llms",
+    "title": "Reasoning Llms",
+    "url": "https://www.promptingguide.ai/guides/reasoning-llms",
+    "route": "/guides/reasoning-llms",
+    "section": "guides",
+    "breadcrumbs": [
+      "Guides",
+      "Reasoning LLMs"
+    ],
+    "file_path": "knowledge_base/guides/reasoning-llms.md",
+    "word_count": 1852,
+    "char_count": 16100
+  },
+  {
+    "id": "introduction",
+    "title": "Introduction",
+    "url": "https://www.promptingguide.ai/introduction",
+    "route": "/introduction",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction"
+    ],
+    "file_path": "knowledge_base/introduction/index.md",
+    "word_count": 161,
+    "char_count": 1144
+  },
+  {
+    "id": "introduction/basics",
+    "title": "Basics of Prompting",
+    "url": "https://www.promptingguide.ai/introduction/basics",
+    "route": "/introduction/basics",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction",
+      "Basics of Prompting"
+    ],
+    "file_path": "knowledge_base/introduction/basics.md",
+    "word_count": 855,
+    "char_count": 5590
+  },
+  {
+    "id": "introduction/elements",
+    "title": "Elements of a Prompt",
+    "url": "https://www.promptingguide.ai/introduction/elements",
+    "route": "/introduction/elements",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction",
+      "Prompt Elements"
+    ],
+    "file_path": "knowledge_base/introduction/elements.md",
+    "word_count": 300,
+    "char_count": 2064
+  },
+  {
+    "id": "introduction/examples",
+    "title": "Examples of Prompts",
+    "url": "https://www.promptingguide.ai/introduction/examples",
+    "route": "/introduction/examples",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction",
+      "Examples of Prompts"
+    ],
+    "file_path": "knowledge_base/introduction/examples.md",
+    "word_count": 2203,
+    "char_count": 14515
+  },
+  {
+    "id": "introduction/settings",
+    "title": "LLM Settings",
+    "url": "https://www.promptingguide.ai/introduction/settings",
+    "route": "/introduction/settings",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction",
+      "LLM Settings"
+    ],
+    "file_path": "knowledge_base/introduction/settings.md",
+    "word_count": 608,
+    "char_count": 3952
+  },
+  {
+    "id": "introduction/tips",
+    "title": "General Tips for Designing Prompts",
+    "url": "https://www.promptingguide.ai/introduction/tips",
+    "route": "/introduction/tips",
+    "section": "introduction",
+    "breadcrumbs": [
+      "Introduction",
+      "General Tips for Designing Prompts"
+    ],
+    "file_path": "knowledge_base/introduction/tips.md",
+    "word_count": 1071,
+    "char_count": 6894
+  },
+  {
+    "id": "models",
+    "title": "Model Prompting Guides",
+    "url": "https://www.promptingguide.ai/models",
+    "route": "/models",
+    "section": "models",
+    "breadcrumbs": [
+      "Models"
+    ],
+    "file_path": "knowledge_base/models/index.md",
+    "word_count": 71,
+    "char_count": 482
+  },
+  {
+    "id": "models/chatgpt",
+    "title": "ChatGPT Prompt Engineering",
+    "url": "https://www.promptingguide.ai/models/chatgpt",
+    "route": "/models/chatgpt",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "ChatGPT"
+    ],
+    "file_path": "knowledge_base/models/chatgpt.md",
+    "word_count": 3276,
+    "char_count": 28359
+  },
+  {
+    "id": "models/claude-3",
+    "title": "Claude 3",
+    "url": "https://www.promptingguide.ai/models/claude-3",
+    "route": "/models/claude-3",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Claude 3"
+    ],
+    "file_path": "knowledge_base/models/claude-3.md",
+    "word_count": 284,
+    "char_count": 2229
+  },
+  {
+    "id": "models/code-llama",
+    "title": "Prompting Guide for Code Llama",
+    "url": "https://www.promptingguide.ai/models/code-llama",
+    "route": "/models/code-llama",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Code Llama"
+    ],
+    "file_path": "knowledge_base/models/code-llama.md",
+    "word_count": 2419,
+    "char_count": 18260
+  },
+  {
+    "id": "models/collection",
+    "title": "LLM Collection",
+    "url": "https://www.promptingguide.ai/models/collection",
+    "route": "/models/collection",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "LLM Collection"
+    ],
+    "file_path": "knowledge_base/models/collection.md",
+    "word_count": 2719,
+    "char_count": 24161
+  },
+  {
+    "id": "models/flan",
+    "title": "Scaling Instruction-Finetuned Language Models",
+    "url": "https://www.promptingguide.ai/models/flan",
+    "route": "/models/flan",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Flan"
+    ],
+    "file_path": "knowledge_base/models/flan.md",
+    "word_count": 481,
+    "char_count": 5151
+  },
+  {
+    "id": "models/gemini",
+    "title": "Getting Started with Gemini",
+    "url": "https://www.promptingguide.ai/models/gemini",
+    "route": "/models/gemini",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Gemini"
+    ],
+    "file_path": "knowledge_base/models/gemini.md",
+    "word_count": 2164,
+    "char_count": 17133
+  },
+  {
+    "id": "models/gemini-advanced",
+    "title": "Gemini Advanced",
+    "url": "https://www.promptingguide.ai/models/gemini-advanced",
+    "route": "/models/gemini-advanced",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Gemini Advanced"
+    ],
+    "file_path": "knowledge_base/models/gemini-advanced.md",
+    "word_count": 910,
+    "char_count": 6836
+  },
+  {
+    "id": "models/gemini-pro",
+    "title": "Gemini 1.5 Pro",
+    "url": "https://www.promptingguide.ai/models/gemini-pro",
+    "route": "/models/gemini-pro",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Gemini 1.5 Pro"
+    ],
+    "file_path": "knowledge_base/models/gemini-pro.md",
+    "word_count": 1711,
+    "char_count": 12079
+  },
+  {
+    "id": "models/gemma",
+    "title": "Gemma",
+    "url": "https://www.promptingguide.ai/models/gemma",
+    "route": "/models/gemma",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Gemma"
+    ],
+    "file_path": "knowledge_base/models/gemma.md",
+    "word_count": 1272,
+    "char_count": 10331
+  },
+  {
+    "id": "models/gpt-4",
+    "title": "GPT-4",
+    "url": "https://www.promptingguide.ai/models/gpt-4",
+    "route": "/models/gpt-4",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "GPT-4"
+    ],
+    "file_path": "knowledge_base/models/gpt-4.md",
+    "word_count": 2519,
+    "char_count": 18339
+  },
+  {
+    "id": "models/grok-1",
+    "title": "Grok-1",
+    "url": "https://www.promptingguide.ai/models/grok-1",
+    "route": "/models/grok-1",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Grok-1"
+    ],
+    "file_path": "knowledge_base/models/grok-1.md",
+    "word_count": 216,
+    "char_count": 1819
+  },
+  {
+    "id": "models/kimi-k2.5",
+    "title": "Kimi K2.5",
+    "url": "https://www.promptingguide.ai/models/kimi-k2.5",
+    "route": "/models/kimi-k2.5",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Kimi K2.5"
+    ],
+    "file_path": "knowledge_base/models/kimi-k2.5.md",
+    "word_count": 1344,
+    "char_count": 10349
+  },
+  {
+    "id": "models/llama",
+    "title": "Llama",
+    "url": "https://www.promptingguide.ai/models/llama",
+    "route": "/models/llama",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "LLaMA"
+    ],
+    "file_path": "knowledge_base/models/llama.md",
+    "word_count": 249,
+    "char_count": 2167
+  },
+  {
+    "id": "models/llama-3",
+    "title": "Llama 3",
+    "url": "https://www.promptingguide.ai/models/llama-3",
+    "route": "/models/llama-3",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Llama 3"
+    ],
+    "file_path": "knowledge_base/models/llama-3.md",
+    "word_count": 268,
+    "char_count": 2502
+  },
+  {
+    "id": "models/mistral-7b",
+    "title": "Mistral 7B LLM",
+    "url": "https://www.promptingguide.ai/models/mistral-7b",
+    "route": "/models/mistral-7b",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Mistral 7B"
+    ],
+    "file_path": "knowledge_base/models/mistral-7b.md",
+    "word_count": 2835,
+    "char_count": 20008
+  },
+  {
+    "id": "models/mistral-large",
+    "title": "Mistral Large",
+    "url": "https://www.promptingguide.ai/models/mistral-large",
+    "route": "/models/mistral-large",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Mistral Large"
+    ],
+    "file_path": "knowledge_base/models/mistral-large.md",
+    "word_count": 365,
+    "char_count": 3146
+  },
+  {
+    "id": "models/mixtral",
+    "title": "Mixtral",
+    "url": "https://www.promptingguide.ai/models/mixtral",
+    "route": "/models/mixtral",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Mixtral"
+    ],
+    "file_path": "knowledge_base/models/mixtral.md",
+    "word_count": 1427,
+    "char_count": 11884
+  },
+  {
+    "id": "models/mixtral-8x22b",
+    "title": "Mixtral 8x22B",
+    "url": "https://www.promptingguide.ai/models/mixtral-8x22b",
+    "route": "/models/mixtral-8x22b",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Mixtral 8x22B"
+    ],
+    "file_path": "knowledge_base/models/mixtral-8x22b.md",
+    "word_count": 230,
+    "char_count": 2248
+  },
+  {
+    "id": "models/olmo",
+    "title": "OLMo",
+    "url": "https://www.promptingguide.ai/models/olmo",
+    "route": "/models/olmo",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "OLMo"
+    ],
+    "file_path": "knowledge_base/models/olmo.md",
+    "word_count": 459,
+    "char_count": 3789
+  },
+  {
+    "id": "models/phi-2",
+    "title": "Phi-2",
+    "url": "https://www.promptingguide.ai/models/phi-2",
+    "route": "/models/phi-2",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Phi-2"
+    ],
+    "file_path": "knowledge_base/models/phi-2.md",
+    "word_count": 924,
+    "char_count": 6841
+  },
+  {
+    "id": "models/sora",
+    "title": "Sora",
+    "url": "https://www.promptingguide.ai/models/sora",
+    "route": "/models/sora",
+    "section": "models",
+    "breadcrumbs": [
+      "Models",
+      "Sora"
+    ],
+    "file_path": "knowledge_base/models/sora.md",
+    "word_count": 410,
+    "char_count": 2909
+  },
+  {
+    "id": "notebooks",
+    "title": "Prompt Engineering Notebooks",
+    "url": "https://www.promptingguide.ai/notebooks",
+    "route": "/notebooks",
+    "section": "notebooks",
+    "breadcrumbs": [
+      "Notebooks"
+    ],
+    "file_path": "knowledge_base/notebooks.md",
+    "word_count": 137,
+    "char_count": 1296
+  },
+  {
+    "id": "papers",
+    "title": "Papers",
+    "url": "https://www.promptingguide.ai/papers",
+    "route": "/papers",
+    "section": "papers",
+    "breadcrumbs": [
+      "Papers"
+    ],
+    "file_path": "knowledge_base/papers.md",
+    "word_count": 5339,
+    "char_count": 54588
+  },
+  {
+    "id": "prompts",
+    "title": "Prompt Hub",
+    "url": "https://www.promptingguide.ai/prompts",
+    "route": "/prompts",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub"
+    ],
+    "file_path": "knowledge_base/prompts/index.md",
+    "word_count": 58,
+    "char_count": 354
+  },
+  {
+    "id": "prompts/adversarial-prompting",
+    "title": "Adversarial Prompting in LLMs",
+    "url": "https://www.promptingguide.ai/prompts/adversarial-prompting",
+    "route": "/prompts/adversarial-prompting",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Adversarial Prompting"
+    ],
+    "file_path": "knowledge_base/prompts/adversarial-prompting/index.md",
+    "word_count": 20,
+    "char_count": 138
+  },
+  {
+    "id": "prompts/adversarial-prompting/jailbreaking-llms",
+    "title": "Jailbreaking LLMs",
+    "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/jailbreaking-llms",
+    "route": "/prompts/adversarial-prompting/jailbreaking-llms",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Adversarial Prompting",
+      "Jailbreaking"
+    ],
+    "file_path": "knowledge_base/prompts/adversarial-prompting/jailbreaking-llms.md",
+    "word_count": 145,
+    "char_count": 1069
+  },
+  {
+    "id": "prompts/adversarial-prompting/prompt-injection",
+    "title": "Prompt Injection in LLMs",
+    "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/prompt-injection",
+    "route": "/prompts/adversarial-prompting/prompt-injection",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Adversarial Prompting",
+      "Prompt Injection"
+    ],
+    "file_path": "knowledge_base/prompts/adversarial-prompting/prompt-injection.md",
+    "word_count": 177,
+    "char_count": 1392
+  },
+  {
+    "id": "prompts/adversarial-prompting/prompt-leaking",
+    "title": "Prompt Leaking in LLMs",
+    "url": "https://www.promptingguide.ai/prompts/adversarial-prompting/prompt-leaking",
+    "route": "/prompts/adversarial-prompting/prompt-leaking",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Adversarial Prompting",
+      "Prompt Leaking"
+    ],
+    "file_path": "knowledge_base/prompts/adversarial-prompting/prompt-leaking.md",
+    "word_count": 270,
+    "char_count": 1976
+  },
+  {
+    "id": "prompts/classification",
+    "title": "LLMs for Classification",
+    "url": "https://www.promptingguide.ai/prompts/classification",
+    "route": "/prompts/classification",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Classification"
+    ],
+    "file_path": "knowledge_base/prompts/classification/index.md",
+    "word_count": 19,
+    "char_count": 130
+  },
+  {
+    "id": "prompts/classification/sentiment",
+    "title": "Sentiment Classification with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/classification/sentiment",
+    "route": "/prompts/classification/sentiment",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Classification",
+      "Sentiment Classification"
+    ],
+    "file_path": "knowledge_base/prompts/classification/sentiment.md",
+    "word_count": 113,
+    "char_count": 944
+  },
+  {
+    "id": "prompts/classification/sentiment-fewshot",
+    "title": "Few-Shot Sentiment Classification with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/classification/sentiment-fewshot",
+    "route": "/prompts/classification/sentiment-fewshot",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Classification",
+      "Few-Shot Sentiment Classification"
+    ],
+    "file_path": "knowledge_base/prompts/classification/sentiment-fewshot.md",
+    "word_count": 116,
+    "char_count": 913
+  },
+  {
+    "id": "prompts/coding",
+    "title": "LLMs for Code Generation",
+    "url": "https://www.promptingguide.ai/prompts/coding",
+    "route": "/prompts/coding",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Coding"
+    ],
+    "file_path": "knowledge_base/prompts/coding/index.md",
+    "word_count": 20,
+    "char_count": 127
+  },
+  {
+    "id": "prompts/coding/code-snippet",
+    "title": "Generate Code Snippets with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/coding/code-snippet",
+    "route": "/prompts/coding/code-snippet",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Coding",
+      "Generate Code Snippet"
+    ],
+    "file_path": "knowledge_base/prompts/coding/code-snippet.md",
+    "word_count": 100,
+    "char_count": 832
+  },
+  {
+    "id": "prompts/coding/mysql-query",
+    "title": "Produce MySQL Queries using LLMs",
+    "url": "https://www.promptingguide.ai/prompts/coding/mysql-query",
+    "route": "/prompts/coding/mysql-query",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Coding",
+      "Generate MySQL Query"
+    ],
+    "file_path": "knowledge_base/prompts/coding/mysql-query.md",
+    "word_count": 125,
+    "char_count": 1112
+  },
+  {
+    "id": "prompts/coding/tikz",
+    "title": "Drawing TiKZ Diagram",
+    "url": "https://www.promptingguide.ai/prompts/coding/tikz",
+    "route": "/prompts/coding/tikz",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Coding",
+      "Draw TiKZ Diagram"
+    ],
+    "file_path": "knowledge_base/prompts/coding/tikz.md",
+    "word_count": 109,
+    "char_count": 820
+  },
+  {
+    "id": "prompts/creativity",
+    "title": "LLMs for Creativity",
+    "url": "https://www.promptingguide.ai/prompts/creativity",
+    "route": "/prompts/creativity",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Creativity"
+    ],
+    "file_path": "knowledge_base/prompts/creativity/index.md",
+    "word_count": 18,
+    "char_count": 117
+  },
+  {
+    "id": "prompts/creativity/infinite-primes",
+    "title": "Proof of Infinite Primes in Shakespeare Style",
+    "url": "https://www.promptingguide.ai/prompts/creativity/infinite-primes",
+    "route": "/prompts/creativity/infinite-primes",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Creativity",
+      "Infinite Primes"
+    ],
+    "file_path": "knowledge_base/prompts/creativity/infinite-primes.md",
+    "word_count": 145,
+    "char_count": 989
+  },
+  {
+    "id": "prompts/creativity/interdisciplinary",
+    "title": "Interdisciplinary Tasks with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/creativity/interdisciplinary",
+    "route": "/prompts/creativity/interdisciplinary",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Creativity",
+      "Interdisciplinary"
+    ],
+    "file_path": "knowledge_base/prompts/creativity/interdisciplinary.md",
+    "word_count": 117,
+    "char_count": 906
+  },
+  {
+    "id": "prompts/creativity/new-words",
+    "title": "Inventing New Words",
+    "url": "https://www.promptingguide.ai/prompts/creativity/new-words",
+    "route": "/prompts/creativity/new-words",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Creativity",
+      "Inventing New Words"
+    ],
+    "file_path": "knowledge_base/prompts/creativity/new-words.md",
+    "word_count": 180,
+    "char_count": 1175
+  },
+  {
+    "id": "prompts/creativity/rhymes",
+    "title": "Rhyming with Proofs",
+    "url": "https://www.promptingguide.ai/prompts/creativity/rhymes",
+    "route": "/prompts/creativity/rhymes",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Creativity",
+      "Rhymes"
+    ],
+    "file_path": "knowledge_base/prompts/creativity/rhymes.md",
+    "word_count": 114,
+    "char_count": 806
+  },
+  {
+    "id": "prompts/evaluation",
+    "title": "LLM Evaluation",
+    "url": "https://www.promptingguide.ai/prompts/evaluation",
+    "route": "/prompts/evaluation",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Evaluation"
+    ],
+    "file_path": "knowledge_base/prompts/evaluation/index.md",
+    "word_count": 30,
+    "char_count": 179
+  },
+  {
+    "id": "prompts/evaluation/plato-dialogue",
+    "title": "Evaluate Plato's Dialogue",
+    "url": "https://www.promptingguide.ai/prompts/evaluation/plato-dialogue",
+    "route": "/prompts/evaluation/plato-dialogue",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Evaluation",
+      "Evaluate Plato's Dialogue"
+    ],
+    "file_path": "knowledge_base/prompts/evaluation/plato-dialogue.md",
+    "word_count": 202,
+    "char_count": 1401
+  },
+  {
+    "id": "prompts/image-generation",
+    "title": "Image Generation",
+    "url": "https://www.promptingguide.ai/prompts/image-generation",
+    "route": "/prompts/image-generation",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Image Generation"
+    ],
+    "file_path": "knowledge_base/prompts/image-generation/index.md",
+    "word_count": 19,
+    "char_count": 127
+  },
+  {
+    "id": "prompts/image-generation/alphabet-person",
+    "title": "Draw a Person Using Alphabet Letters",
+    "url": "https://www.promptingguide.ai/prompts/image-generation/alphabet-person",
+    "route": "/prompts/image-generation/alphabet-person",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Image Generation",
+      "Draw a Person Using Alphabet"
+    ],
+    "file_path": "knowledge_base/prompts/image-generation/alphabet-person.md",
+    "word_count": 300,
+    "char_count": 1825
+  },
+  {
+    "id": "prompts/information-extraction",
+    "title": "Information Extraction with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/information-extraction",
+    "route": "/prompts/information-extraction",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Information Extraction"
+    ],
+    "file_path": "knowledge_base/prompts/information-extraction/index.md",
+    "word_count": 19,
+    "char_count": 140
+  },
+  {
+    "id": "prompts/information-extraction/extract-models",
+    "title": "Extract Model Names from Papers",
+    "url": "https://www.promptingguide.ai/prompts/information-extraction/extract-models",
+    "route": "/prompts/information-extraction/extract-models",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Information Extraction",
+      "Extract Model Names"
+    ],
+    "file_path": "knowledge_base/prompts/information-extraction/extract-models.md",
+    "word_count": 307,
+    "char_count": 2214
+  },
+  {
+    "id": "prompts/mathematics",
+    "title": "Mathematical Understanding with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/mathematics",
+    "route": "/prompts/mathematics",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Mathematics"
+    ],
+    "file_path": "knowledge_base/prompts/mathematics/index.md",
+    "word_count": 19,
+    "char_count": 136
+  },
+  {
+    "id": "prompts/mathematics/composite-functions",
+    "title": "Evaluating Composite Functions",
+    "url": "https://www.promptingguide.ai/prompts/mathematics/composite-functions",
+    "route": "/prompts/mathematics/composite-functions",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Mathematics",
+      "Evaluating Composite Functions"
+    ],
+    "file_path": "knowledge_base/prompts/mathematics/composite-functions.md",
+    "word_count": 113,
+    "char_count": 787
+  },
+  {
+    "id": "prompts/mathematics/odd-numbers",
+    "title": "Adding Odd Numbers with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/mathematics/odd-numbers",
+    "route": "/prompts/mathematics/odd-numbers",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Mathematics",
+      "Adding Odd Numbers"
+    ],
+    "file_path": "knowledge_base/prompts/mathematics/odd-numbers.md",
+    "word_count": 171,
+    "char_count": 1141
+  },
+  {
+    "id": "prompts/question-answering",
+    "title": "Question Answering with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/question-answering",
+    "route": "/prompts/question-answering",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Question Answering"
+    ],
+    "file_path": "knowledge_base/prompts/question-answering/index.md",
+    "word_count": 20,
+    "char_count": 134
+  },
+  {
+    "id": "prompts/question-answering/closed-domain",
+    "title": "Closed Domain Question Answering with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/question-answering/closed-domain",
+    "route": "/prompts/question-answering/closed-domain",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Question Answering",
+      "Closed Domain Question Answering"
+    ],
+    "file_path": "knowledge_base/prompts/question-answering/closed-domain.md",
+    "word_count": 216,
+    "char_count": 1498
+  },
+  {
+    "id": "prompts/question-answering/open-domain",
+    "title": "Open Domain Question Answering with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/question-answering/open-domain",
+    "route": "/prompts/question-answering/open-domain",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Question Answering",
+      "Open Domain Question Answering"
+    ],
+    "file_path": "knowledge_base/prompts/question-answering/open-domain.md",
+    "word_count": 191,
+    "char_count": 1253
+  },
+  {
+    "id": "prompts/question-answering/science-qa",
+    "title": "Science Question Answering with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/question-answering/science-qa",
+    "route": "/prompts/question-answering/science-qa",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Question Answering",
+      "Science Question Answering"
+    ],
+    "file_path": "knowledge_base/prompts/question-answering/science-qa.md",
+    "word_count": 262,
+    "char_count": 1877
+  },
+  {
+    "id": "prompts/reasoning",
+    "title": "Reasoning with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/reasoning",
+    "route": "/prompts/reasoning",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Reasoning"
+    ],
+    "file_path": "knowledge_base/prompts/reasoning/index.md",
+    "word_count": 18,
+    "char_count": 116
+  },
+  {
+    "id": "prompts/reasoning/indirect-reasoning",
+    "title": "Indirect Reasoning with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/reasoning/indirect-reasoning",
+    "route": "/prompts/reasoning/indirect-reasoning",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Reasoning",
+      "Indirect Reasoning"
+    ],
+    "file_path": "knowledge_base/prompts/reasoning/indirect-reasoning.md",
+    "word_count": 334,
+    "char_count": 2296
+  },
+  {
+    "id": "prompts/reasoning/physical-reasoning",
+    "title": "Physical Reasoning with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/reasoning/physical-reasoning",
+    "route": "/prompts/reasoning/physical-reasoning",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Reasoning",
+      "Physical Reasoning"
+    ],
+    "file_path": "knowledge_base/prompts/reasoning/physical-reasoning.md",
+    "word_count": 131,
+    "char_count": 858
+  },
+  {
+    "id": "prompts/text-summarization",
+    "title": "Text Summarization with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/text-summarization",
+    "route": "/prompts/text-summarization",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Text Summarization"
+    ],
+    "file_path": "knowledge_base/prompts/text-summarization/index.md",
+    "word_count": 19,
+    "char_count": 132
+  },
+  {
+    "id": "prompts/text-summarization/explain-concept",
+    "title": "Explain Concepts with LLMs",
+    "url": "https://www.promptingguide.ai/prompts/text-summarization/explain-concept",
+    "route": "/prompts/text-summarization/explain-concept",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Text Summarization",
+      "Explain A Concept"
+    ],
+    "file_path": "knowledge_base/prompts/text-summarization/explain-concept.md",
+    "word_count": 207,
+    "char_count": 1557
+  },
+  {
+    "id": "prompts/truthfulness",
+    "title": "Truthfulness in LLMs",
+    "url": "https://www.promptingguide.ai/prompts/truthfulness",
+    "route": "/prompts/truthfulness",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Truthfulness"
+    ],
+    "file_path": "knowledge_base/prompts/truthfulness/index.md",
+    "word_count": 16,
+    "char_count": 105
+  },
+  {
+    "id": "prompts/truthfulness/identify-hallucination",
+    "title": "Identify Hallucination in LLM Responses",
+    "url": "https://www.promptingguide.ai/prompts/truthfulness/identify-hallucination",
+    "route": "/prompts/truthfulness/identify-hallucination",
+    "section": "prompts",
+    "breadcrumbs": [
+      "Prompt Hub",
+      "Truthfulness",
+      "Hallucination Identification"
+    ],
+    "file_path": "knowledge_base/prompts/truthfulness/identify-hallucination.md",
+    "word_count": 524,
+    "char_count": 3597
+  },
+  {
+    "id": "readings",
+    "title": "Additional Readings",
+    "url": "https://www.promptingguide.ai/readings",
+    "route": "/readings",
+    "section": "readings",
+    "breadcrumbs": [
+      "Additional Readings"
+    ],
+    "file_path": "knowledge_base/readings.md",
+    "word_count": 950,
+    "char_count": 13973
+  },
+  {
+    "id": "research",
+    "title": "LLM Research Findings",
+    "url": "https://www.promptingguide.ai/research",
+    "route": "/research",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings"
+    ],
+    "file_path": "knowledge_base/research/index.md",
+    "word_count": 97,
+    "char_count": 653
+  },
+  {
+    "id": "research/groq",
+    "title": "What is Groq?",
+    "url": "https://www.promptingguide.ai/research/groq",
+    "route": "/research/groq",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "What is Groq?"
+    ],
+    "file_path": "knowledge_base/research/groq.md",
+    "word_count": 300,
+    "char_count": 2421
+  },
+  {
+    "id": "research/guided-cot",
+    "title": "LM-Guided Chain-of-Thought",
+    "url": "https://www.promptingguide.ai/research/guided-cot",
+    "route": "/research/guided-cot",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "LM-Guided CoT"
+    ],
+    "file_path": "knowledge_base/research/guided-cot.md",
+    "word_count": 246,
+    "char_count": 1956
+  },
+  {
+    "id": "research/infini-attention",
+    "title": "Efficient Infinite Context Transformers",
+    "url": "https://www.promptingguide.ai/research/infini-attention",
+    "route": "/research/infini-attention",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "Infini-Attention"
+    ],
+    "file_path": "knowledge_base/research/infini-attention.md",
+    "word_count": 163,
+    "char_count": 1364
+  },
+  {
+    "id": "research/llm-agents",
+    "title": "LLM Agents",
+    "url": "https://www.promptingguide.ai/research/llm-agents",
+    "route": "/research/llm-agents",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "LLM Agents"
+    ],
+    "file_path": "knowledge_base/research/llm-agents.md",
+    "word_count": 2558,
+    "char_count": 20813
+  },
+  {
+    "id": "research/llm-reasoning",
+    "title": "LLM Reasoning",
+    "url": "https://www.promptingguide.ai/research/llm-reasoning",
+    "route": "/research/llm-reasoning",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "LLM Reasoning"
+    ],
+    "file_path": "knowledge_base/research/llm-reasoning.md",
+    "word_count": 492,
+    "char_count": 4172
+  },
+  {
+    "id": "research/llm-recall",
+    "title": "LLM In-Context Recall is Prompt Dependent",
+    "url": "https://www.promptingguide.ai/research/llm-recall",
+    "route": "/research/llm-recall",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "LLM In-Context Recall"
+    ],
+    "file_path": "knowledge_base/research/llm-recall.md",
+    "word_count": 167,
+    "char_count": 1442
+  },
+  {
+    "id": "research/llm-tokenization",
+    "title": "LLM Tokenization",
+    "url": "https://www.promptingguide.ai/research/llm-tokenization",
+    "route": "/research/llm-tokenization",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "LLM Tokenization"
+    ],
+    "file_path": "knowledge_base/research/llm-tokenization.md",
+    "word_count": 324,
+    "char_count": 2418
+  },
+  {
+    "id": "research/rag",
+    "title": "Retrieval Augmented Generation (RAG) for LLMs",
+    "url": "https://www.promptingguide.ai/research/rag",
+    "route": "/research/rag",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "RAG for LLMs"
+    ],
+    "file_path": "knowledge_base/research/rag.md",
+    "word_count": 5707,
+    "char_count": 44747
+  },
+  {
+    "id": "research/rag_hallucinations",
+    "title": "Reducing Hallucination in Structured Outputs via RAG",
+    "url": "https://www.promptingguide.ai/research/rag_hallucinations",
+    "route": "/research/rag_hallucinations",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "RAG Reduces Hallucination"
+    ],
+    "file_path": "knowledge_base/research/rag_hallucinations.md",
+    "word_count": 138,
+    "char_count": 1139
+  },
+  {
+    "id": "research/rag-faithfulness",
+    "title": "How Faithful are RAG Models?",
+    "url": "https://www.promptingguide.ai/research/rag-faithfulness",
+    "route": "/research/rag-faithfulness",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "RAG Faithfulness"
+    ],
+    "file_path": "knowledge_base/research/rag-faithfulness.md",
+    "word_count": 161,
+    "char_count": 1272
+  },
+  {
+    "id": "research/synthetic_data",
+    "title": "Best Practices and Lessons Learned on Synthetic Data for Language Models",
+    "url": "https://www.promptingguide.ai/research/synthetic_data",
+    "route": "/research/synthetic_data",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "Synthetic Data"
+    ],
+    "file_path": "knowledge_base/research/synthetic_data.md",
+    "word_count": 143,
+    "char_count": 1025
+  },
+  {
+    "id": "research/thoughtsculpt",
+    "title": "Reasoning with Intermediate Revision and Search for LLMs",
+    "url": "https://www.promptingguide.ai/research/thoughtsculpt",
+    "route": "/research/thoughtsculpt",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "ThoughtSculpt"
+    ],
+    "file_path": "knowledge_base/research/thoughtsculpt.md",
+    "word_count": 215,
+    "char_count": 1710
+  },
+  {
+    "id": "research/trustworthiness-in-llms",
+    "title": "Trustworthiness in LLMs",
+    "url": "https://www.promptingguide.ai/research/trustworthiness-in-llms",
+    "route": "/research/trustworthiness-in-llms",
+    "section": "research",
+    "breadcrumbs": [
+      "LLM Research Findings",
+      "Trustworthiness in LLMs"
+    ],
+    "file_path": "knowledge_base/research/trustworthiness-in-llms.md",
+    "word_count": 541,
+    "char_count": 4338
+  },
+  {
+    "id": "risks",
+    "title": "Risks & Misuses",
+    "url": "https://www.promptingguide.ai/risks",
+    "route": "/risks",
+    "section": "risks",
+    "breadcrumbs": [
+      "Risks & Misuses"
+    ],
+    "file_path": "knowledge_base/risks/index.md",
+    "word_count": 106,
+    "char_count": 716
+  },
+  {
+    "id": "risks/adversarial",
+    "title": "Adversarial Prompting in LLMs",
+    "url": "https://www.promptingguide.ai/risks/adversarial",
+    "route": "/risks/adversarial",
+    "section": "risks",
+    "breadcrumbs": [
+      "Risks & Misuses",
+      "Adversarial Prompting"
+    ],
+    "file_path": "knowledge_base/risks/adversarial.md",
+    "word_count": 3050,
+    "char_count": 21393
+  },
+  {
+    "id": "risks/biases",
+    "title": "Biases",
+    "url": "https://www.promptingguide.ai/risks/biases",
+    "route": "/risks/biases",
+    "section": "risks",
+    "breadcrumbs": [
+      "Risks & Misuses",
+      "Biases"
+    ],
+    "file_path": "knowledge_base/risks/biases.md",
+    "word_count": 516,
+    "char_count": 2938
+  },
+  {
+    "id": "risks/factuality",
+    "title": "Factuality",
+    "url": "https://www.promptingguide.ai/risks/factuality",
+    "route": "/risks/factuality",
+    "section": "risks",
+    "breadcrumbs": [
+      "Risks & Misuses",
+      "Factuality"
+    ],
+    "file_path": "knowledge_base/risks/factuality.md",
+    "word_count": 235,
+    "char_count": 1325
+  },
+  {
+    "id": "services",
+    "title": "Services",
+    "url": "https://www.promptingguide.ai/services",
+    "route": "/services",
+    "section": "services",
+    "breadcrumbs": [
+      "Services"
+    ],
+    "file_path": "knowledge_base/services.md",
+    "word_count": 121,
+    "char_count": 926
+  },
+  {
+    "id": "techniques",
+    "title": "Prompting Techniques",
+    "url": "https://www.promptingguide.ai/techniques",
+    "route": "/techniques",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques"
+    ],
+    "file_path": "knowledge_base/techniques/index.md",
+    "word_count": 53,
+    "char_count": 352
+  },
+  {
+    "id": "techniques/activeprompt",
+    "title": "Active-Prompt",
+    "url": "https://www.promptingguide.ai/techniques/activeprompt",
+    "route": "/techniques/activeprompt",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Active-Prompt"
+    ],
+    "file_path": "knowledge_base/techniques/activeprompt.md",
+    "word_count": 175,
+    "char_count": 1527
+  },
+  {
+    "id": "techniques/ape",
+    "title": "Automatic Prompt Engineer (APE)",
+    "url": "https://www.promptingguide.ai/techniques/ape",
+    "route": "/techniques/ape",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Automatic Prompt Engineer"
+    ],
+    "file_path": "knowledge_base/techniques/ape.md",
+    "word_count": 341,
+    "char_count": 2945
+  },
+  {
+    "id": "techniques/art",
+    "title": "Automatic Reasoning and Tool-use (ART)",
+    "url": "https://www.promptingguide.ai/techniques/art",
+    "route": "/techniques/art",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Automatic Reasoning and Tool-use"
+    ],
+    "file_path": "knowledge_base/techniques/art.md",
+    "word_count": 265,
+    "char_count": 2223
+  },
+  {
+    "id": "techniques/consistency",
+    "title": "Self-Consistency",
+    "url": "https://www.promptingguide.ai/techniques/consistency",
+    "route": "/techniques/consistency",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Self-Consistency"
+    ],
+    "file_path": "knowledge_base/techniques/consistency.md",
+    "word_count": 843,
+    "char_count": 4473
+  },
+  {
+    "id": "techniques/cot",
+    "title": "Chain-of-Thought Prompting",
+    "url": "https://www.promptingguide.ai/techniques/cot",
+    "route": "/techniques/cot",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Chain-of-Thought Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/cot.md",
+    "word_count": 825,
+    "char_count": 5503
+  },
+  {
+    "id": "techniques/dsp",
+    "title": "Directional Stimulus Prompting",
+    "url": "https://www.promptingguide.ai/techniques/dsp",
+    "route": "/techniques/dsp",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Directional Stimulus Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/dsp.md",
+    "word_count": 124,
+    "char_count": 1147
+  },
+  {
+    "id": "techniques/fewshot",
+    "title": "Few-Shot Prompting",
+    "url": "https://www.promptingguide.ai/techniques/fewshot",
+    "route": "/techniques/fewshot",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Few-shot Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/fewshot.md",
+    "word_count": 971,
+    "char_count": 6129
+  },
+  {
+    "id": "techniques/graph",
+    "title": "GraphPrompts",
+    "url": "https://www.promptingguide.ai/techniques/graph",
+    "route": "/techniques/graph",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Graph Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/graph.md",
+    "word_count": 63,
+    "char_count": 639
+  },
+  {
+    "id": "techniques/knowledge",
+    "title": "Generated Knowledge Prompting",
+    "url": "https://www.promptingguide.ai/techniques/knowledge",
+    "route": "/techniques/knowledge",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Generate Knowledge Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/knowledge.md",
+    "word_count": 994,
+    "char_count": 6100
+  },
+  {
+    "id": "techniques/meta-prompting",
+    "title": "Meta Prompting",
+    "url": "https://www.promptingguide.ai/techniques/meta-prompting",
+    "route": "/techniques/meta-prompting",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Meta Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/meta-prompting.md",
+    "word_count": 451,
+    "char_count": 3574
+  },
+  {
+    "id": "techniques/multimodalcot",
+    "title": "Multimodal CoT Prompting",
+    "url": "https://www.promptingguide.ai/techniques/multimodalcot",
+    "route": "/techniques/multimodalcot",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Multimodal CoT"
+    ],
+    "file_path": "knowledge_base/techniques/multimodalcot.md",
+    "word_count": 132,
+    "char_count": 1344
+  },
+  {
+    "id": "techniques/pal",
+    "title": "PAL (Program-Aided Language Models)",
+    "url": "https://www.promptingguide.ai/techniques/pal",
+    "route": "/techniques/pal",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Program-Aided Language Models"
+    ],
+    "file_path": "knowledge_base/techniques/pal.md",
+    "word_count": 750,
+    "char_count": 5235
+  },
+  {
+    "id": "techniques/prompt_chaining",
+    "title": "Prompt Chaining",
+    "url": "https://www.promptingguide.ai/techniques/prompt_chaining",
+    "route": "/techniques/prompt_chaining",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Prompt Chaining"
+    ],
+    "file_path": "knowledge_base/techniques/prompt_chaining.md",
+    "word_count": 889,
+    "char_count": 6474
+  },
+  {
+    "id": "techniques/rag",
+    "title": "Retrieval Augmented Generation (RAG)",
+    "url": "https://www.promptingguide.ai/techniques/rag",
+    "route": "/techniques/rag",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Retrieval Augmented Generation"
+    ],
+    "file_path": "knowledge_base/techniques/rag.md",
+    "word_count": 449,
+    "char_count": 3933
+  },
+  {
+    "id": "techniques/react",
+    "title": "ReAct Prompting",
+    "url": "https://www.promptingguide.ai/techniques/react",
+    "route": "/techniques/react",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "ReAct"
+    ],
+    "file_path": "knowledge_base/techniques/react.md",
+    "word_count": 1549,
+    "char_count": 11449
+  },
+  {
+    "id": "techniques/reflexion",
+    "title": "Reflexion",
+    "url": "https://www.promptingguide.ai/techniques/reflexion",
+    "route": "/techniques/reflexion",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Reflexion"
+    ],
+    "file_path": "knowledge_base/techniques/reflexion.md",
+    "word_count": 905,
+    "char_count": 7556
+  },
+  {
+    "id": "techniques/tot",
+    "title": "Tree of Thoughts (ToT)",
+    "url": "https://www.promptingguide.ai/techniques/tot",
+    "route": "/techniques/tot",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Tree of Thoughts"
+    ],
+    "file_path": "knowledge_base/techniques/tot.md",
+    "word_count": 594,
+    "char_count": 4904
+  },
+  {
+    "id": "techniques/zeroshot",
+    "title": "Zero-Shot Prompting",
+    "url": "https://www.promptingguide.ai/techniques/zeroshot",
+    "route": "/techniques/zeroshot",
+    "section": "techniques",
+    "breadcrumbs": [
+      "Prompting Techniques",
+      "Zero-shot Prompting"
+    ],
+    "file_path": "knowledge_base/techniques/zeroshot.md",
+    "word_count": 298,
+    "char_count": 2307
+  },
+  {
+    "id": "tools",
+    "title": "Tools & Libraries",
+    "url": "https://www.promptingguide.ai/tools",
+    "route": "/tools",
+    "section": "tools",
+    "breadcrumbs": [
+      "Tools"
+    ],
+    "file_path": "knowledge_base/tools.md",
+    "word_count": 154,
+    "char_count": 3203
+  }
+]

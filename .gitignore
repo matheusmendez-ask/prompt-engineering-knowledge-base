@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Temporary raw HTML cache generated during scraping
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
